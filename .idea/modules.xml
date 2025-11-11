@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Collection_Framework/Collection_Framework.iml" filepath="$PROJECT_DIR$/Collection_Framework/Collection_Framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Practice Collection Framework.iml" filepath="$PROJECT_DIR$/.idea/Practice Collection Framework.iml" />
+    </modules>
+  </component>
+</project>
